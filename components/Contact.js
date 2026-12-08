@@ -17,6 +17,10 @@ export default function Contact() {
         <a href="mailto:main@ishtar.tech" className="btn-primary">
           Send mail
         </a>
+
+        <p className="contact__legal">
+          <a href="/privacy-policy">Privacy Policy</a>
+        </p>
       </div>
 
       <style jsx>{`
@@ -42,6 +46,10 @@ export default function Contact() {
           line-height: 1.6;
           margin-bottom: 40px;
           color: rgba(255, 255, 255, 0.85);
+        }
+        .contact__legal {
+          margin-top: 32px;
+          font-size: 0.9rem;
         }
         .contact__address strong {
           display: block;
