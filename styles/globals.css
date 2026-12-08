@@ -210,3 +210,15 @@ a.btn-primary:focus {
   .pp__inner { padding: 32px 22px; border-radius: 14px; }
   .pp h1 { font-size: 1.8rem; }
 }
+.pp h3 {
+  font-size: 1.05rem;
+  color: #333;
+  margin: 24px 0 8px;
+}
+.pp__list {
+  margin: 0 0 16px 22px;
+  line-height: 1.75;
+  color: #555;
+}
+.pp__list li { margin-bottom: 2px; }
+.pp__address { margin-bottom: 16px; }

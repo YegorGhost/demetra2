@@ -6,8 +6,26 @@ export const metadata = {
   description: 'Privacy Policy of ISHTAR, SL for the website ishtar.tech',
 };
 
+const COMPANY = 'ISHTAR, SL';
 const EMAIL = 'main@ishtar.tech';
 const Mail = () => <a href={`mailto:${EMAIL}`}>{EMAIL}</a>;
+
+const Address = ({ reg }) => (
+  <address className="pp__address">
+    <strong>{COMPANY}</strong><br />
+    {reg && <>Registration Number: 25344<br /></>}
+    Carrer Ciutat de Valls, Núm. 56-58<br />
+    Casa Margarita 2-1<br />
+    Andorra la Vella, Andorra<br />
+    Email: <Mail />
+  </address>
+);
+
+const List = ({ items }) => (
+  <ul className="pp__list">
+    {items.map((i) => <li key={i}>{i}</li>)}
+  </ul>
+);
 
 export default function PrivacyPolicy() {
   return (
@@ -24,250 +42,276 @@ export default function PrivacyPolicy() {
           <h1>Privacy Policy</h1>
           <p className="pp__date">Effective Date: December 8, 2026</p>
 
+          <h2>Application</h2>
           <p>
-            Thank you for visiting the ISHTAR affiliate network website located at{' '}
-            <a href="https://ishtar.tech">ishtar.tech</a> (the &quot;Site&quot;). ISHTAR, SL
-            (&quot;ISHTAR&quot;, &quot;we&quot;, &quot;us&quot;) is committed to protecting the
-            privacy of your personally identifiable information. We provide this privacy policy
-            (&quot;Privacy Policy&quot;) in order to explain our online information practices and
-            the choices you can make about the way your information is used by us. You must agree
-            to this Privacy Policy, in its entirety, including our use of cookies, in order to
-            register an account (&quot;Account&quot;) with the ISHTAR affiliate network
-            (&quot;Affiliate Network&quot;) and log into your Account as a member of the Affiliate
-            Network. Your acceptance of both this Privacy Policy and our use of cookies on the Site
-            shall be deemed a blanket acceptance of such Privacy Policy and cookie usage for all
-            future attempts to log in and access your Account. If you do not agree to this Privacy
-            Policy in its entirety, you are not authorized to register for an Account on the
-            Affiliate Network.
-          </p>
-
-          <h2>Privacy Policies Used in Connection with Your Account</h2>
-          <p>
-            When you register for an Account on the Affiliate Network, we use a password-protected
-            third-party portal to store your personal information, and we may share your personal
-            information with such third party (&quot;Third Party Agent&quot;) as is necessary for
-            the performance of your Account and the Affiliate Network.
-          </p>
-
-          <h2>Personally Identifiable Information</h2>
-          <p>
-            We collect personally identifiable information when you register for an Account or
-            otherwise choose to provide personally identifiable information to us. Personally
-            identifiable information is any information that can be used to identify or locate a
-            particular person or entity. This may include, but is not limited to: business entity
-            name and/or your title with the applicable business entity, as well as your personal
-            and/or business entity related e-mail address, mailing address, daytime and/or cellular
-            telephone numbers, messenger contacts, account information (or other information that
-            we require in order to pay any amounts due to you under the Affiliate Network) and/or
-            any other information requested on the applicable registration form. For purposes of
-            this Privacy Policy, your account information shall be considered &quot;Sensitive
-            Information.&quot;
-          </p>
-
-          <h2>Non-Personally Identifiable Information</h2>
-          <p>
-            We may collect certain non-personally identifiable information about you when you visit
-            certain pages of this Site and/or register for an Account on the Affiliate Network,
-            such as the type of browser you are using, the type of operating system you are using,
-            and the domain name of your Internet service provider, and share such information with
-            our Third Party Agent. We use the non-personally identifiable information that we
-            collect to improve the design and content of the Site and to enable us to personalize
-            your Internet experience. We also may use this information in the aggregate to analyze
-            Site usage.
-          </p>
-
-          <h2>Cookies and Web Beacons</h2>
-          <p>
-            To enhance your experience with the Site, we use &quot;cookies.&quot; You cannot
-            register for an Account or log into the Affiliate Network without agreeing to accept
-            the cookies that we use with the Site. Cookies are small packets of data stored on your
-            computer and used by your browser to store your preferences. Cookies, by themselves, do
-            not tell us your e-mail address or other personally identifiable information. We use
-            cookies to understand Site usage and to improve the content and offerings on the Site.
-            You may set your browser to warn you that cookies are in use, or to block the use of
-            cookies. Most browsers are set to accept cookies. If your browser is not set to accept
-            cookies, certain uses of the Site may require you to go to your browser preferences to
-            enable cookies. Each browser is different, so check the &quot;Help&quot; menu of your
-            browser to learn how to change your cookie preferences. If you change computers,
-            operating systems or browsers, or use multiple computers or browsers, you will need to
-            repeat this process for each computer and each browser.
+            At {COMPANY} (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;), we understand the
+            importance of safeguarding your privacy. This Privacy Policy governs the use of{' '}
+            <a href="https://ishtar.tech">https://ishtar.tech</a> (the &quot;Website&quot;) and
+            describes how and why we process your personal data, what personal data we collect,
+            how it is stored, how that data may be used, with whom we may share it, how we
+            safeguard it, and your choices regarding such uses and disclosures.
           </p>
           <p>
-            We may additionally collect information using web beacons, which are commonly referred
-            to in the industry as web bugs, pixel tags or clear GIFs. Web beacons are electronic
-            images that may be used on the Site, in your Account, or in our emails to deliver
-            cookies, count visits and determine if an email has been opened and acted upon.
-          </p>
-
-          <h2>End User Information</h2>
-          <p>
-            We do not collect personally identifiable information about your end users. However, we
-            do use cookies to track anonymous traffic data about your end users. When end users who
-            visit member affiliate sites click on the advertisement(s) they have chosen to display
-            through their Accounts on the Affiliate Network, we will utilize cookies and/or web
-            beacons to track such end users&apos; activities at our merchant site(s). In certain
-            circumstances, we may use cookie-less tracking methods to track such end users.
-          </p>
-
-          <h2>Use of Information</h2>
-          <p>
-            We use your personally identifiable information: (a) to send you information regarding
-            your Account and the Affiliate Network; (b) to track your compliance with our Terms and
-            Conditions (&quot;Terms and Conditions&quot;); and/or (c) for validation, suppression,
-            content improvement and feedback purposes. You agree that we, or our Third Party Agent,
-            may contact you at any time with updates and/or any other information that we may deem
-            appropriate for you to receive in connection with your Account on the Affiliate
-            Network.
-          </p>
-
-          <h2>Information Sharing</h2>
-          <p>
-            As a general rule, and other than in connection with the limited exceptions set forth
-            below, we will not sell, share or rent your personally identifiable information to or
-            with others. Notwithstanding the foregoing, we may, from time to time, provide such
-            information to certain third-party administrative vendors for efficiency purposes in
-            providing administrative or program management services in connection with your
-            Account. Any third-party vendor so used has agreed to protect the confidentiality of
-            information provided by us.
+            This Privacy Policy applies solely to your interactions with our Website. It does not
+            govern third-party websites you may access through links on our Website. Those
+            websites maintain their own privacy policies and practices.
           </p>
           <p>
-            Further, we reserve the right to share your personally identifiable information: (a)
-            where required by law, or requested by a court of competent jurisdiction; (b) in the
-            event of any reorganization, merger, sale, joint venture, assignment, transfer or other
-            disposition of all or any portion of our business, assets or stock; (c) where you are
-            in violation of this Privacy Policy, the Terms and Conditions and/or any services
-            agreement; (d) in the case of a dispute; or (e) where we determine, in our sole
-            discretion, that such disclosure is necessary to protect our rights and/or those of a
-            third party, or necessary to protect us from liability of any kind. The aforementioned
-            includes exchanging information with other companies and organizations for fraud
-            protection.
-          </p>
-
-          <h2>International Transfer of Data</h2>
-          <p>
-            ISHTAR, SL is located in the Principality of Andorra. As part of your membership in the
-            Affiliate Network, we may transfer information that we collect about you and your end
-            users, including personal information, to affiliated entities or to other third parties
-            across borders, from your country or jurisdiction to other countries or jurisdictions
-            around the world. If you or your end users are located in a region with laws governing
-            data collection and use that differ from the laws of Andorra, please note that the
-            information may be transferred to countries that do not have the same data protection
-            laws as your jurisdiction. By using the Affiliate Network, you consent to such transfer
-            and to the use and disclosure of information about you and your end users, including
-            personal information, as described in this Privacy Policy.
-          </p>
-
-          <h2>Data Retention</h2>
-          <p>
-            Subject to any mandatory obligations to delete data, your information may be retained
-            by us and in our Third Party Agent portal, server logs, databases and records for as
-            long as necessary for the purposes described in this Privacy Policy.
-          </p>
-
-          <h2>Third Party Links</h2>
-          <p>
-            The Site may contain links to third-party websites (&quot;Third Party Websites&quot;).
-            Please be aware that we are not responsible for the privacy practices of Third Party
-            Websites. We encourage you to be aware when you leave the Site and to read the privacy
-            policies of each and every website that collects personally identifiable information.
-            This Privacy Policy applies solely to information collected by the Site.
-          </p>
-
-          <h2>Your Employees</h2>
-          <p>
-            Your acceptance of the terms of this Privacy Policy, in their entirety, shall extend to
-            your employees, if any. You agree that any of your employees that access your Account,
-            or visit the Site within the scope of their employment with you, agree to the terms of
+            By accessing or using the Website, you acknowledge that you have read and understood
             this Privacy Policy.
           </p>
 
-          <h2>Minors</h2>
+          <h2>Personal Data Controller</h2>
+          <p>The controller of your personal data is:</p>
+          <Address reg />
           <p>
-            We encourage parents and guardians to spend time online with their children and to
-            participate in and monitor the interactive activities of their children. We will never
-            knowingly collect any personal information about individuals under eighteen (18) years
-            of age. If we obtain actual knowledge that we have collected personal information about
-            an individual under eighteen (18) years of age, that information will be immediately
-            deleted from our database.
+            Depending on the nature of a given processing activity, the Company may act as a data
+            controller or a data processor. Where the Company and a third party jointly determine
+            the purposes and means of a processing activity, they may be regarded as joint
+            controllers under applicable law. In such cases, both parties shall maintain a written
+            arrangement defining their respective responsibilities, ensuring data subject rights
+            can be effectively exercised, and allocating liability appropriately. A summary of
+            that arrangement is available to data subjects upon request directed to <Mail />.
           </p>
 
-          <h2>Security</h2>
+          <h3>Company as Data Controller</h3>
           <p>
-            We endeavor to safeguard and protect our Account holders&apos; information. When Account
-            holders submit personally identifiable information to the Affiliate Network, their
-            personally identifiable information is protected both online and offline. When our
-            registration process asks registrants to submit Sensitive Information (such as bank
-            account information), and when we transmit such Sensitive Information, that Sensitive
-            Information is encrypted and protected with SSL/TLS encryption. The Third Party Agent
-            servers that we utilize to store personally identifiable information are kept in a
-            secure physical environment, and the Third Party Agent has security measures in place
-            to protect against the loss, misuse and alteration of personally identifiable
-            information stored on its servers.
+            Where the Company determines the purposes and means of processing personal data (i.e.
+            maintaining accounts, subscriptions, website functionality, billing, customer support,
+            etc.), the Company acts as the data controller and is responsible for ensuring that
+            such processing complies with applicable data protection law.
           </p>
           <p>
-            Please be advised that, although we take every reasonable precaution available to
-            protect your data, no data transmission over the Internet can be guaranteed to be 100%
-            secure. Therefore, we cannot warrant that your information will be absolutely secure.
-            Any transmission of data at or through our Site is at your own risk. However, access to
-            your personally identifiable information is strictly limited and not accessible to the
-            public. Only employees and third-party agents that need the information to perform a
-            specific job are granted access to personally identifiable information. In compliance
-            with applicable laws, we shall notify you and any applicable regulatory agencies in the
-            event that we learn of an information security breach with respect to your personally
-            identifiable information. You will be notified via e-mail in the event of such a
-            breach. Please be advised that notice may be delayed in order to address the needs of
-            law enforcement, determine the scope of network damage, and engage in remedial
-            measures.
-          </p>
-          <p>
-            You acknowledge that you provide your personally identifiable information to us with
-            knowledgeable consent and at your own risk.
+            In this capacity, the Company is the primary point of contact for data subject
+            requests relating to account data and website interactions. Requests should be
+            directed to <Mail />.
           </p>
 
-          <h2>Deleting and Updating Your Information</h2>
+          <h3>Company as Data Processor</h3>
           <p>
-            If you would like to delete or update the personally identifiable information that we
-            have collected from you, simply email us at: <Mail />. We will process your request,
-            where possible and subject to the terms and conditions contained herein, within a
-            reasonable period of time after receipt. To protect your privacy and security, we will
-            take reasonable steps to help verify your identity before granting access or making
-            corrections.
+            In certain processing activities — for example, where the Company processes data
+            strictly on behalf of and under the documented instructions of a third-party
+            controller (such as when facilitating partner-specific requests or handling data
+            governed by a separate controller&apos;s legal basis) — the Company acts as a data
+            processor. In such cases, the relevant controller bears primary responsibility for the
+            lawfulness of processing, and data subject requests relating to that processing should
+            be directed to that controller in the first instance.
           </p>
 
-          <h2>Opting Out of Receiving E-mail</h2>
+          <h2>Personal Data We Process</h2>
+          <p>We process the following categories of personal data:</p>
+
+          <h3>Information You Provide</h3>
+          <p>We may collect information that you voluntarily provide to us, including:</p>
+          <List items={[
+            'Full name',
+            'Email address',
+            'Phone number',
+            'Company name',
+            'Job title',
+            'Billing information',
+            'Information submitted through contact forms',
+            'Customer support requests',
+            'Any other information you choose to provide',
+          ]} />
+
+          <h3>Information Collected Automatically</h3>
+          <p>When you use the Website, we may automatically collect:</p>
+          <List items={[
+            'IP address',
+            'Browser type and version',
+            'Device information',
+            'Operating system',
+            'Date and time of access',
+            'Referring website',
+            'Usage data and Website interaction information',
+            'Cookie identifiers',
+          ]} />
+
+          <h2>Age Restrictions</h2>
+          <p>Our Website and services are not intended for individuals under the age of 18.</p>
           <p>
-            You may at any time choose to stop receiving emails containing general information
-            regarding ISHTAR by following the instructions at the end of each such email or by
-            contacting us at <Mail />. Should you be contacted by our Third Party Agent through
-            email, you can follow the instructions at the end of each such email to stop receiving
-            such emails. There may be a short delay of up to several business days while your
-            request is being verified, deployed and processed across our servers. Notwithstanding
-            the foregoing, we may continue to contact you for the purpose of communicating
-            information relating to your Account, as well as to respond to any inquiry or request
-            made by you.
+            If we become aware that personal data has been collected from a child without
+            appropriate legal consent, we will take reasonable steps to delete such information.
           </p>
 
-          <h2>Notification of Changes</h2>
+          <h2>Cookies</h2>
           <p>
-            We reserve the right to change or update this Privacy Policy at any time by posting a
-            clear and conspicuous notice on the Site explaining that we are changing our Privacy
-            Policy. All Privacy Policy changes will take effect immediately upon their posting on
-            the Site. Please check the Site periodically for any changes. Your continued use of the
-            Site and/or acceptance of our e-mail communications following the posting of changes to
-            this Privacy Policy will constitute your acceptance of any and all changes.
+            We use cookies and similar technologies to improve Website functionality and user
+            experience. Cookies may be used for:
+          </p>
+          <List items={[
+            'Essential Website functionality',
+            'Security purposes',
+            'Remembering user preferences',
+            'Analytics and performance monitoring',
+            'Marketing and advertising (where applicable)',
+          ]} />
+          <p>
+            You may control cookies through your browser settings. Disabling certain cookies may
+            affect Website functionality.
+          </p>
+          <p>
+            Where required by law, we will request your consent before placing non-essential
+            cookies.
           </p>
 
-          <h2>Contact Us</h2>
+          <h2>How We Use Your Information</h2>
+          <p>We may process personal data for the following purposes:</p>
+          <List items={[
+            'Providing and maintaining the Website',
+            'Creating and managing user accounts',
+            'Delivering requested services',
+            'Processing transactions',
+            'Customer support',
+            'Improving Website performance and functionality',
+            'Analytics and business intelligence',
+            'Fraud prevention and security monitoring',
+            'Sending service communications',
+            'Marketing communications (where legally permitted)',
+            'Compliance with legal obligations',
+            'Enforcement of contractual rights',
+          ]} />
           <p>
-            If you have any questions regarding this Privacy Policy, or would like more information
-            on our privacy practices, please contact us at: <Mail />.
+            If we intend to process personal data for a purpose materially different from the
+            original purpose of collection, we will provide additional notice where required by
+            law.
           </p>
-          <address className="pp__address">
-            <strong>ISHTAR, SL</strong><br />
-            Carrer Ciutat de Valls, Núm. 56-58<br />
-            Casa Margarita 2-1<br />
-            Andorra la Vella, Andorra
-          </address>
+
+          <h2>Legal Basis for Processing (EEA / UK)</h2>
+          <p>
+            Where the GDPR or similar laws apply, we process personal data on one or more of the
+            following legal bases:
+          </p>
+          <List items={[
+            'Performance of a contract',
+            'Compliance with legal obligations',
+            'Legitimate interests',
+            'Consent',
+            'Protection of vital interests',
+          ]} />
+
+          <h2>Sharing of Information</h2>
+          <p>We may share personal data with:</p>
+
+          <h3>Service Providers</h3>
+          <p>Third-party vendors assisting with:</p>
+          <List items={[
+            'Hosting',
+            'Cloud services',
+            'Analytics',
+            'Customer support',
+            'Payment processing',
+            'Marketing services',
+          ]} />
+          <p>These providers are contractually required to protect personal data.</p>
+
+          <h3>Corporate Transactions</h3>
+          <p>Personal data may be transferred in connection with:</p>
+          <List items={[
+            'Mergers',
+            'Acquisitions',
+            'Investments',
+            'Reorganizations',
+            'Asset sales',
+          ]} />
+
+          <h3>Legal Requirements</h3>
+          <p>We may disclose personal data:</p>
+          <List items={[
+            'To comply with applicable laws',
+            'In response to lawful requests by authorities',
+            'To protect our legal rights',
+            'To prevent fraud or illegal activity',
+          ]} />
+          <p>We do not sell personal data unless expressly stated in this Privacy Policy.</p>
+
+          <h2>International Data Transfers</h2>
+          <p>
+            Personal data may be transferred to and processed in countries outside your country
+            of residence. Where required, we implement appropriate safeguards, including:
+          </p>
+          <List items={[
+            'Standard Contractual Clauses (SCCs)',
+            'Adequacy decisions',
+            'Data Processing Agreements',
+            'Other legally recognized transfer mechanisms',
+          ]} />
+
+          <h2>Data Security</h2>
+          <p>
+            We maintain reasonable administrative, technical, and organizational measures designed
+            to protect personal data, including:
+          </p>
+          <List items={[
+            'Access controls',
+            'Encryption',
+            'Secure storage systems',
+            'Monitoring and logging',
+            'Employee confidentiality obligations',
+            'Security assessments',
+          ]} />
+          <p>However, no transmission or storage system can be guaranteed to be 100% secure.</p>
+
+          <h2>Data Retention</h2>
+          <p>We retain personal data only for as long as necessary to:</p>
+          <List items={[
+            'Provide services',
+            'Fulfill contractual obligations',
+            'Comply with legal requirements',
+            'Resolve disputes',
+            'Enforce agreements',
+          ]} />
+          <p>
+            Retention periods may vary depending on the type of information and applicable legal
+            requirements.
+          </p>
+
+          <h2>Your Privacy Rights</h2>
+          <p>Subject to applicable law, you may have the right to:</p>
+          <List items={[
+            'Access your personal data',
+            'Correct inaccurate information',
+            'Request deletion',
+            'Restrict processing',
+            'Object to processing',
+            'Withdraw consent',
+            'Request data portability',
+            'Lodge a complaint with a supervisory authority',
+          ]} />
+          <p>To exercise these rights, contact: <Mail /></p>
+
+          <h2>California Privacy Rights (CCPA/CPRA)</h2>
+          <p>California residents may have the right to:</p>
+          <List items={[
+            'Know what personal information is collected',
+            'Access specific personal information',
+            'Request deletion',
+            'Correct inaccurate information',
+            'Limit certain uses of sensitive personal information',
+            'Opt out of the sale or sharing of personal information (if applicable)',
+            'Receive equal service regardless of privacy choices',
+          ]} />
+          <p>Requests may be submitted to: <Mail /></p>
+          <p>We do not sell personal information unless expressly disclosed in this Privacy Policy.</p>
+
+          <h2>Changes to This Privacy Policy</h2>
+          <p>We may update this Privacy Policy from time to time.</p>
+          <p>
+            Any changes will be posted on this page with an updated effective date. Where required
+            by law, we will provide additional notice regarding material changes.
+          </p>
+          <p>
+            Continued use of the Website following publication of changes constitutes acceptance
+            of the updated Privacy Policy.
+          </p>
+
+          <h2>Contact Information</h2>
+          <p>
+            If you have any questions regarding this Privacy Policy or our data processing
+            practices, please contact us:
+          </p>
+          <Address />
         </section>
       </main>
     </>
